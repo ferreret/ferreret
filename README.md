@@ -1,134 +1,39 @@
-# 👨‍💻 Nicolás Barceló Lozano
+# Nicolás Barceló
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://www.linkedin.com/in/ferreret/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-nicolasbarcelo.dev-7c3aed?logo=vercel)](https://portfolio.nicolasbarcelo.dev)
-📍 Barcelona, Spain | ✉️ ferreret@gmail.com
+**Building AI solutions that read, understand and act.**
 
----
+AI & Software Engineer in Barcelona. 26+ years shipping enterprise software, most of them in document capture and automation, much of it for hospital laboratories. Physicist by training, engineer by insistence.
 
-## 🚀 About Me
+[Portfolio](https://portfolio.nicolasbarcelo.dev) · [LinkedIn](https://www.linkedin.com/in/ferreret/) · [X](https://x.com/nickpage100) · ferreret@gmail.com
 
-Senior **Software Engineer** with **25+ years** building enterprise systems, document management platforms and process automation. Physicist by training, engineer by insistence.
+## What I build
 
-Since 2023 I've been deliberately reorienting my craft toward **AI Agents**, **LLM orchestration** and **agentic development workflows** — combining a strong foundation in **.NET / C#** with **Python** and **FastAPI** on the backend. On the frontend I lean on **React 19 + TypeScript** for the apps I ship, while still leveling up the React side.
+- **Read**: OCR, barcode and form recognition that turn scanned documents into structured data.
+- **Understand**: language models that extract and check what a document says, running locally when the data can't leave the building.
+- **Act**: agents that take over repetitive work, with a human in the loop where it matters.
 
-⚡ I build tools I use myself first: a personal Obsidian vault driven by Claude Code agents, dashboards on top of Garmin / Google Calendar / Proxmox, an investment tracker for my family, and several agent prototypes. Most of them live in this profile.
+## Featured projects
 
----
+| Project | What it is |
+|---|---|
+| [clinical-intake-verifier](https://github.com/ferreret/clinical-intake-verifier) | AI-assisted intake of clinical lab requests with a human in the loop: per-field provenance, traffic-light fusion against a mock LIS and evaluation on every change. |
+| [vet-front-desk-agent](https://github.com/ferreret/vet-front-desk-agent) | AI phone front desk for veterinary clinics: identity resolution with confidence over a messy legacy database. |
+| [docscan](https://github.com/ferreret/docscan) | DocScan Studio, a cross-platform desktop app for batch document capture: scanning, image processing, barcodes, OCR and export through a composable pipeline. |
+| [batch-reactor-reprocess-classifier](https://github.com/ferreret/batch-reactor-reprocess-classifier) | XGBoost classifier that predicts reprocessing in batch-reactor production orders. My MSc thesis, rescued with a live Streamlit demo. |
+| [kaggle-playground-s6e10](https://github.com/ferreret/kaggle-playground-s6e10) | Kaggle Playground S6E10, solved from scratch in one notebook that explains every concept the first time it appears. |
+| [portfolio](https://github.com/ferreret/portfolio) | My portfolio site: React 19, TypeScript and Vite, self-hosted with Dokploy. |
 
-## 💼 Professional Experience
+More case studies and write-ups on the [portfolio](https://portfolio.nicolasbarcelo.dev).
 
-### 🏢 Tecnomedia Sistemas — *Data & Documentation Technology Specialist*
-📍 Barcelona, Spain | 📆 Nov 2002 – Present
+## Stack
 
-- 🤖 **AI Agents & Generative AI**
-  - Building and shipping **AI agents** for enterprise document workflows using **Claude Code**, **LangChain**, **LangGraph**, **CrewAI**, **n8n** and **Azure AI**.
-  - **MCP** (Model Context Protocol) servers and clients for first-class agent integrations.
-  - Reliable LLM orchestration with **OpenAI**, **Gemini** and **Anthropic** SDKs.
+- **AI & agents**: Claude Code, MCP, LangGraph, OpenAI / Anthropic / Gemini SDKs, local LLMs, OCR
+- **Backend**: C# / .NET 10, Python, FastAPI, SQL Server, PostgreSQL
+- **Frontend**: React 19, TypeScript, Tailwind CSS
+- **Infra**: Proxmox, Docker, Dokploy, Cloudflare Tunnel
 
-- 📄 **Document & Data Platforms**
-  - Lead developer on document management products in **.NET (C# / WPF / WinForms)** and **SQL Server** — currently porting the legacy stack to **.NET 10 + FastAPI + React 19**.
-  - Multi-tenant pipelines for digitization, indexing, OCR/ICR and barcode/PDF417 recognition.
+## Background
 
-- 📊 **AI / ML Projects**
-  - Text classification and NLP for knowledge management.
-  - Industrial quality prediction with classical ML.
+MSc in AI, Data Science & Big Data (IEBS Business School, 2022–23) · BSc in Physics (Universitat de Barcelona) · TensorFlow Developer Certificate · Azure AZ-900 and AI-900 · Spanish and Catalan (native), English (professional).
 
-- 🔗 **Integration & Automation**
-  - **REST APIs** with **FastAPI** and **.NET Minimal API**.
-  - **RPA** and integration glue with **C#**, **Python** and **n8n**.
-
----
-
-### 🏢 NexTReT — *Programmer / Analyst Programmer*
-📍 Barcelona, Spain | 📆 Dec 2000 – Nov 2002
-- Enterprise applications in **VB6**, **ASP (VBScript)** and **SQL Server**.
-- HR and payroll management systems with **PowerBuilder**.
-
----
-
-### 🏢 Datasix Sistemas — *Consultant*
-📍 Barcelona, Spain | 📆 Oct 1999 – Dec 2000
-- Business Intelligence solutions (**VBA**, **SQL Server**, **OLAP**).
-- Data Warehouses and Data Marts.
-
----
-
-## 🎓 Education
-
-- 🎓 **Master’s in AI, Data Science & ML, Big Data** — IEBS Business School (2022–2023)
-- 🎓 **Bachelor’s Degree in Physics** — Universitat de Barcelona (1999)
-
----
-
-## 📜 Certifications
-
-- ✅ TensorFlow Developer Certificate (2024)
-- ✅ AZ-900 Microsoft Azure Fundamentals
-- ✅ AI-900 Azure AI Fundamentals
-- ✅ PCEP-30-02 Python Entry-Level Programmer
-- ✅ PCEP-31-03 Python Associate Programmer
-
----
-
-## 🛠️ Tech Stack
-
-### 🤖 AI & Agents
-![Claude Code](https://img.shields.io/badge/Claude%20Code-Agentic%20Dev-d97757?logo=anthropic)
-![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-7c3aed)
-![LangChain](https://img.shields.io/badge/LangChain-Framework-1c3c3c)
-![LangGraph](https://img.shields.io/badge/LangGraph-Orchestration-228B22)
-![CrewAI](https://img.shields.io/badge/CrewAI-Multi--Agent-red)
-![OpenAI](https://img.shields.io/badge/OpenAI-API-412991?logo=openai)
-![Gemini](https://img.shields.io/badge/Google%20Gemini-API-1a73e8?logo=googlegemini)
-![RAG](https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Gen-lightblue)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange?logo=tensorflow)
-
----
-
-### 💻 Backend
-![C#](https://img.shields.io/badge/C%23-.NET%2010-512bd4?logo=csharp)
-![FastAPI](https://img.shields.io/badge/FastAPI-Python-009688?logo=fastapi)
-![Python](https://img.shields.io/badge/Python-3.12+-yellow?logo=python)
-![REST](https://img.shields.io/badge/REST-API-blue?logo=swagger)
-
-### 🎨 Frontend
-![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178c6?logo=typescript)
-![React](https://img.shields.io/badge/React-19-61dafb?logo=react)
-![Tailwind](https://img.shields.io/badge/Tailwind-v4-38bdf8?logo=tailwindcss)
-![Vite](https://img.shields.io/badge/Vite-Build-646cff?logo=vite)
-
-### 🗄️ Data
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-DB-336791?logo=postgresql)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-DB-cc2927?logo=microsoftsqlserver)
-![SQLite](https://img.shields.io/badge/SQLite-Embedded-003b57?logo=sqlite)
-![Alembic](https://img.shields.io/badge/Alembic-Migrations-1c1c1c)
-
-### ☁️ Infra & DevOps
-![Proxmox](https://img.shields.io/badge/Proxmox-Virtualization-e57000?logo=proxmox)
-![Docker](https://img.shields.io/badge/Docker-Containers-2496ed?logo=docker)
-![Dokploy](https://img.shields.io/badge/Dokploy-Self--hosted%20PaaS-0d9488)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-Tunnel-f38020?logo=cloudflare)
-![Azure](https://img.shields.io/badge/Azure-Cloud-0078d4?logo=microsoftazure)
-
-### ⚙️ Automation & Workflows
-![n8n](https://img.shields.io/badge/n8n-Low--Code-ea4b71?logo=n8n)
-![RPA](https://img.shields.io/badge/RPA-Automation-2e8b57)
-
----
-
-## 🌍 Languages
-
-- 🇪🇸 Spanish — Native
-- 🏴 Catalan — Native
-- 🇬🇧 English — Professional
-
----
-
-## 📫 Let’s Connect
-
-💼 [LinkedIn](https://www.linkedin.com/in/ferreret/) · 🌐 [portfolio.nicolasbarcelo.dev](https://portfolio.nicolasbarcelo.dev) · 📧 ferreret@gmail.com
-
----
-
-⭐ Always open to collaborate on **AI agents**, **LLM orchestration** and **enterprise automation** projects.
+Full CV on the [portfolio](https://portfolio.nicolasbarcelo.dev).
