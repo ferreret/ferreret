@@ -2,7 +2,7 @@
 
 **Building AI solutions that read, understand and act.**
 
-AI & Software Engineer in Barcelona. 26+ years shipping enterprise software, most of them in document capture and automation, much of it for hospital laboratories. Physicist by training, engineer by insistence.
+AI & Software Engineer in Barcelona. 27+ years shipping enterprise software, most of them in document capture and automation, much of it for hospital laboratories. Physicist by training, engineer by insistence.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-nicolasbarcelo.dev-337a59?style=flat-square)](https://portfolio.nicolasbarcelo.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-ferreret-337a59?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ferreret/) [![X](https://img.shields.io/badge/X-@nickpage100-337a59?style=flat-square&logo=x&logoColor=white)](https://x.com/nickpage100) [![Email](https://img.shields.io/badge/Email-ferreret@gmail.com-337a59?style=flat-square&logo=gmail&logoColor=white)](mailto:ferreret@gmail.com)
 
@@ -52,7 +52,7 @@ More case studies and write-ups on the [portfolio](https://portfolio.nicolasbarc
 
 ## Stack
 
-- **AI & agents**: Claude Code, MCP, LangGraph, OpenAI / Anthropic / Gemini SDKs, local LLMs, OCR
+- **AI & agents**: Claude Code, MCP, OpenAI / Anthropic / Gemini SDKs, local LLMs, OCR
 - **Backend**: C# / .NET 10, Python, FastAPI, SQL Server, PostgreSQL
 - **Frontend**: React 19, TypeScript, Tailwind CSS
 - **Infra**: Proxmox, Docker, Dokploy, Cloudflare Tunnel
